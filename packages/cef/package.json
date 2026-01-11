@@ -1,5 +1,5 @@
 {
-	"name": "@ragempcommunity/types-cef",
+	"name": "@o-codify/ragemp-types-cef",
 	"version": "2.1.9",
 	"description": "Types definitions for RAGE:MP CEF module",
 	"main": "index.d.ts",
@@ -9,6 +9,6 @@
 	"author": "@ragempcommunity",
 	"license": "MIT",
 	"publishConfig": {
-		"access": "public"
+		"registry": "https://npm.pkg.github.com"
 	}
 }

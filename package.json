@@ -5,7 +5,10 @@
 	],
 	"description": "Types definitions for RAGE:MP",
 	"scripts": {
-		"bump-versions": "lerna version --tag-version-prefix='' --no-push"
+		"bump-versions": "lerna version --tag-version-prefix='' --no-push",
+		"publish:cef": "cd packages/cef && npm publish --registry https://npm.pkg.github.com",
+		"publish:client": "cd packages/client && npm publish --registry https://npm.pkg.github.com",
+		"publish:server": "cd packages/server && npm publish --registry https://npm.pkg.github.com"
 	},
 	"repository": {
 		"type": "git",
