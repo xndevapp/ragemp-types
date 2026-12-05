@@ -1,5 +1,5 @@
 {
-	"name": "@o-codify/ragemp-types-cef",
+	"name": "@xndevapp/ragemp-types-cef",
 	"version": "2.1.9",
 	"description": "Types definitions for RAGE:MP CEF module",
 	"main": "index.d.ts",
